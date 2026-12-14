@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Amazon Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Amazon Shopping</h1>
+<h3>Cart: <span id="cartCount">0</span></h3>
+<h3>Total: ₹<span id="totalPrice">0</span></h3>
+<button onclick="resetCart()">Reset Cart</button>
+
+<input type="text" id="search"
+       placeholder="Search products"
+       oninput="searchProducts()">
+<h2>Welcome to Amazon</h2>
+<div class="products">
+<div>
+    <img src="images/laptop.jpg" width="150" alt="Laptop">
+    <h3>Laptop</h3>
+    <P>₹45,999</P>
+    <button onclick ="addToCart(45999)">Add to Cart</button>
+        <button onclick ="removeFromCart(45999)">Remove</button>
+
+
+
+</div>
+<div>
+    <img src="images/Mobile.jpg" width="150" alt="Mobile">
+<h3>Mobile</h3>
+<P>&#8377;19,999</P>
+<button onclick ="addToCart(19999)">Add to Cart</button>
+        <button onclick ="removeFromCart(19999)">Remove</button>
+
+</Div>
+
+<div>
+    <img src="images/Headphone.jpg" width="150" alt="Headphone">
+    <h3>Headphones</h3>
+    <p>&#8377;1,499</p>
+    <button onclick ="addToCart(1499)">Add to Cart</button>
+        <button onclick ="removeFromCart(1499)">Remove</button>
+
+
+</div>
+
+</div>
+<script src ="script.js"></script>
+</body>
+
+</html>

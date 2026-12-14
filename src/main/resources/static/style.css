@@ -1,0 +1,39 @@
+body {
+background-color: #eaeded;
+font-family: Arial;
+}
+
+h1 {
+background-color: #131921;
+color: white;
+padding: 20px;
+}
+
+button {
+background-color: #ffd814;
+color: black;
+padding: 10px;
+border-radius: 5px;
+cursor: pointer;
+
+
+}
+
+.products > div {
+background-color: white;
+border:1px solid gray;
+padding: 20px;
+margin: 15px;
+border-radius: 8px;
+
+}
+.products {
+display: flex;
+gap: 20px;
+flex-direction: row;
+}
+.products img {
+width: 150px;
+height: 150px;
+object-fit: contain;
+}
