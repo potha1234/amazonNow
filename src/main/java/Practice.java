@@ -18,6 +18,7 @@ practice.setSalary(50000);
 System.out.println(practice.getSalary());
 
 System.out.println("Developer B changes");
+System.out.println("Developer A changes");
 
 }
 
