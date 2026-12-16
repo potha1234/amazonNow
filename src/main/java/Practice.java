@@ -17,7 +17,7 @@ Practice practice = new Practice();
 practice.setSalary(50000);
 System.out.println(practice.getSalary());
 
-System.out.println("Amazon feature development");
+System.out.println("Developer A changes");
 
 }
 
